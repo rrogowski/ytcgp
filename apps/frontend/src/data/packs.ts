@@ -15,6 +15,75 @@ interface Pack {
 
 export const ALL_PACKS: Pack[] = [
   {
+    code: "RDS",
+    name: "Rise of Destiny",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//6/69/RDS-BoosterEN.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Secret Rare", odds: 1 / 24 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
+    code: "SD1",
+    name: "Structure Deck: Dragon's Roar",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//1/1a/SD1-DeckEN.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Ultra Rare", odds: 1 / 12 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Ultra Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
+    code: "SD2",
+    name: "Structure Deck: Zombie Madness",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//5/5d/SD2-DeckEN.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Ultra Rare", odds: 1 / 12 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Ultra Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
     code: "SOD",
     name: "Soul of the Duelist",
     cost: 500,

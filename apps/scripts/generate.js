@@ -38,9 +38,12 @@ const RELEASED_SET_NAMES = [
   // "Starter Deck: Yugi Evolution",
   // "Starter Deck: Kaiba Evolution",
   // "Collectible Tins 2004",
-  "Soul of the Duelist",
-  "Dark Beginning 1",
-  "Tournament Pack 5",
+  // "Soul of the Duelist",
+  // "Dark Beginning 1",
+  // "Tournament Pack 5",
+  "Rise of Destiny",
+  "Structure Deck: Dragon's Roar",
+  "Structure Deck: Zombie Madness",
 ];
 
 const sets = JSON.parse(

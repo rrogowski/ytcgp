@@ -1,6 +1,7 @@
 import { findPackByCode } from "./packs";
 
 export const ALL_EXPANSIONS = [
+  { name: "Cry of the Ancients", codes: ["SD1", "RDS", "SD2"] },
   { name: "Hallowed Spirits", codes: ["SOD", "TP5", "DB1"] },
   { name: "Bending Order", codes: ["IOC", "AST"] },
   { name: "Advent of Discord", codes: ["MFC", "DCR"] },
