@@ -41,9 +41,12 @@ const RELEASED_SET_NAMES = [
   // "Soul of the Duelist",
   // "Dark Beginning 1",
   // "Tournament Pack 5",
-  "Rise of Destiny",
-  "Structure Deck: Dragon's Roar",
-  "Structure Deck: Zombie Madness",
+  // "Rise of Destiny",
+  // "Structure Deck: Dragon's Roar",
+  // "Structure Deck: Zombie Madness",
+  "Flaming Eternity",
+  "Structure Deck: Blaze of Destruction",
+  "Structure Deck: Fury from the Deep",
 ];
 
 const sets = JSON.parse(
