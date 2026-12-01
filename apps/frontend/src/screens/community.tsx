@@ -7,6 +7,7 @@ import { FullPageText } from "../components/full-page-text";
 import { findCardByCode, getCardsInSet, getThumbnailUrl } from "../data/cards";
 import { ALL_EXPANSIONS } from "../data/expansions";
 import { ALL_PACKS, findPackByCode } from "../data/packs";
+import { sendDiscordMessageWithPrompt } from "../feat/discord/message";
 import { useUser } from "../lib/auth";
 import { useCollection } from "../lib/firestore";
 import { useTransaction } from "../lib/transaction";
@@ -113,6 +114,8 @@ export const Community: React.FC = () => {
           <button
             onClick={() =>
               giveStimulus(
+                user.displayName,
+                "duel reward",
                 profiles.docs.map((d) => d.id),
                 3000,
                 10,
@@ -124,6 +127,8 @@ export const Community: React.FC = () => {
           <button
             onClick={() =>
               giveStimulus(
+                user.displayName,
+                "stimmy",
                 profiles.docs.map((d) => d.id),
                 12000,
                 40,
@@ -131,6 +136,13 @@ export const Community: React.FC = () => {
             }
           >
             Give Stimulus
+          </button>
+        </>
+      )}
+      {user.displayName === "Roman Rogowski" && (
+        <>
+          <button onClick={sendDiscordMessageWithPrompt}>
+            Send Discord Message
           </button>
         </>
       )}

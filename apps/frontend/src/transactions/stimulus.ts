@@ -1,8 +1,11 @@
 import { doc } from "firebase/firestore";
+import { sendDiscordMessage } from "../feat/discord/message";
 import { executeTransaction } from "../lib/firestore";
 import { profilesRef } from "../models/profile";
 
 export const giveStimulusTransaction = async (
+  initiatorDisplayName: string | null,
+  allotmentType: "duel reward" | "stimmy",
   profileIds: string[],
   yen: number,
   wonderPoints: number,
@@ -15,7 +18,9 @@ export const giveStimulusTransaction = async (
     return;
   }
 
-  return executeTransaction(async (t) => {
+  const reason = prompt("Enter a reason (optional)");
+
+  await executeTransaction(async (t) => {
     const profiles = await Promise.all(
       profileIds.map(async (id) => {
         const ref = doc(profilesRef, id);
@@ -33,4 +38,15 @@ export const giveStimulusTransaction = async (
       });
     }
   });
+
+  const nickname =
+    initiatorDisplayName === "Roman Rogowski"
+      ? "Dev Roni"
+      : initiatorDisplayName === "Will Hairfield"
+        ? "Mod Will"
+        : "Hacker ???";
+  const emoji = allotmentType === "duel reward" ? "😌" : "🤑";
+  sendDiscordMessage(
+    `[TEST] ${nickname} granted a ${allotmentType} ${emoji} Reason: ${reason ?? `guess what i said, guess what i said......... becuh`}`,
+  );
 };
