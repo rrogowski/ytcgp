@@ -15,6 +15,75 @@ interface Pack {
 
 export const ALL_PACKS: Pack[] = [
   {
+    code: "FET",
+    name: "Flaming Eternity",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//d/da/FET-BoosterEN.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Secret Rare", odds: 1 / 24 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+      [{ rarity: "Secret Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
+    code: "SD3",
+    name: "Structure Deck: Blaze of Destruction",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//e/e6/SD3-DeckEN2.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Ultra Rare", odds: 1 / 12 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Ultra Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
+    code: "SD4",
+    name: "Structure Deck: Fury from the Deep",
+    cost: 500,
+    imageUrl: "https://ms.yugipedia.com//4/43/SD4-DeckEN.png",
+    rarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [
+        { rarity: "Ultra Rare", odds: 1 / 12 },
+        { rarity: "Common", odds: 1 / 1 },
+      ],
+    ],
+    godPackRarityTable: [
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Common", odds: 1 / 1 }],
+      [{ rarity: "Ultra Rare", odds: 1 / 1 }],
+    ],
+  },
+  {
     code: "RDS",
     name: "Rise of Destiny",
     cost: 500,
