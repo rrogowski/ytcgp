@@ -47,6 +47,6 @@ export const giveStimulusTransaction = async (
         : "Hacker ???";
   const emoji = allotmentType === "duel reward" ? "😌" : "🤑";
   sendDiscordMessage(
-    `[TEST] ${nickname} granted a ${allotmentType} ${emoji} Reason: ${reason ?? `guess what i said, guess what i said......... becuh`}`,
+    `${nickname} granted a ${allotmentType} ${emoji} Reason: ${reason ?? `guess what i said, guess what i said......... becuh`}`,
   );
 };
